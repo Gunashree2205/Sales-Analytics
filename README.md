@@ -1,4 +1,4 @@
-# Sales-Analytics: AdventureWorks Power BI Dashboard
+# Sales-Analytics
 
 ## Project Overview
 This project presents an interactive Power BI report built on the AdventureWorks dataset. The dashboard tracks key business metrics across sales performance, product profitability, regional distribution, and customer behavior to support data-driven decision-making.
